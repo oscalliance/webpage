@@ -334,7 +334,11 @@ const projectContributors = {
     "projects/huge-wplacey":
         [
             "N/A"
-        ]
+        ],
+    "projects/bfdia-thumbnails":
+        [
+            "N/A"
+        ],
 };
 
 function populateProjectContributors(container) {

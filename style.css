@@ -367,7 +367,7 @@ body:not(.page-fade-in) .page.active {
     position: relative;
 }
 
-.project-card:nth-child(-n+6) { /* fix da layout!! */
+.project-card:nth-child(n) { /* fix da layout!! -n+5 or something */
     flex-basis: 30%; 
 }
 
